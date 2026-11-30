@@ -1,10 +1,10 @@
 {
-  "evidence_record_count": 410,
-  "finished_utc": "2026-11-23T10:23:32+00:00",
-  "new_or_updated_records_this_run": 151,
-  "run_id": "064cc077544c",
+  "evidence_record_count": 420,
+  "finished_utc": "2026-11-30T11:15:25+00:00",
+  "new_or_updated_records_this_run": 177,
+  "run_id": "fa110719447b",
   "source_count": 21,
-  "started_utc": "2026-11-23T10:17:36+00:00",
+  "started_utc": "2026-11-30T11:03:25+00:00",
   "summaries": [
     {
       "errors": [],
@@ -15,8 +15,8 @@
     },
     {
       "errors": [],
-      "fetched": 19,
-      "records": 19,
+      "fetched": 20,
+      "records": 20,
       "source_id": "REG",
       "url": "https://www.reg.rw/"
     },
@@ -43,8 +43,8 @@
     },
     {
       "errors": [],
-      "fetched": 7,
-      "records": 7,
+      "fetched": 8,
+      "records": 8,
       "source_id": "REMA",
       "url": "https://www.rema.gov.rw/"
     },
@@ -52,8 +52,8 @@
       "errors": [
         "https://www.rura.rw/publications/board-decisions: HTTP Error 404: Not Found"
       ],
-      "fetched": 18,
-      "records": 18,
+      "fetched": 17,
+      "records": 17,
       "source_id": "RURA",
       "url": "https://www.rura.rw/"
     },
@@ -65,7 +65,9 @@
       "url": "https://www.minecofin.gov.rw/"
     },
     {
-      "errors": [],
+      "errors": [
+        "https://www.rra.gov.rw/: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+      ],
       "fetched": 1,
       "records": 1,
       "source_id": "RRA",
@@ -87,8 +89,8 @@
     },
     {
       "errors": [],
-      "fetched": 5,
-      "records": 5,
+      "fetched": 6,
+      "records": 6,
       "source_id": "WASAC",
       "url": "https://www.wasac.rw/"
     },
@@ -108,10 +110,14 @@
     },
     {
       "errors": [
-        "https://data.worldbank.org/country/rwanda: HTTP Error 403: Forbidden"
+        "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RW: HTTP Error 500: Internal Server Error",
+        "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=RW: HTTP Error 500: Internal Server Error",
+        "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=RW: The read operation timed out",
+        "https://data.worldbank.org/indicator/ER.H2O.FWTL.ZS?locations=RW: The read operation timed out",
+        "https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS?locations=RW: The read operation timed out"
       ],
-      "fetched": 1,
-      "records": 1,
+      "fetched": 12,
+      "records": 12,
       "source_id": "WORLD_BANK",
       "url": "https://data.worldbank.org/country/rwanda"
     },
@@ -135,15 +141,15 @@
     },
     {
       "errors": [],
-      "fetched": 17,
-      "records": 17,
+      "fetched": 15,
+      "records": 15,
       "source_id": "SEFORALL",
       "url": "https://www.seforall.org/"
     },
     {
       "errors": [],
-      "fetched": 1,
-      "records": 1,
+      "fetched": 30,
+      "records": 16,
       "source_id": "UNFCCC",
       "url": "https://unfccc.int/documents"
     },
