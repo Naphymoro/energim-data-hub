@@ -1,10 +1,10 @@
 {
-  "evidence_record_count": 427,
-  "finished_utc": "2026-12-07T11:08:13+00:00",
-  "new_or_updated_records_this_run": 177,
-  "run_id": "6ba062e84b15",
+  "evidence_record_count": 438,
+  "finished_utc": "2026-12-14T17:05:07+00:00",
+  "new_or_updated_records_this_run": 182,
+  "run_id": "39c4b43758e6",
   "source_count": 21,
-  "started_utc": "2026-12-07T10:58:43+00:00",
+  "started_utc": "2026-12-14T16:51:49+00:00",
   "summaries": [
     {
       "errors": [],
@@ -21,9 +21,7 @@
       "url": "https://www.reg.rw/"
     },
     {
-      "errors": [
-        "https://www.reg.rw/what-we-do/generation/methane-gas: <urlopen error _ssl.c:1001: The handshake operation timed out>"
-      ],
+      "errors": [],
       "fetched": 18,
       "records": 18,
       "source_id": "EDCL",
@@ -38,8 +36,8 @@
     },
     {
       "errors": [],
-      "fetched": 16,
-      "records": 16,
+      "fetched": 20,
+      "records": 20,
       "source_id": "NISR",
       "url": "https://statistics.gov.rw/"
     },
@@ -54,8 +52,8 @@
       "errors": [
         "https://www.rura.rw/publications/board-decisions: HTTP Error 404: Not Found"
       ],
-      "fetched": 17,
-      "records": 17,
+      "fetched": 18,
+      "records": 18,
       "source_id": "RURA",
       "url": "https://www.rura.rw/"
     },
@@ -67,7 +65,9 @@
       "url": "https://www.minecofin.gov.rw/"
     },
     {
-      "errors": [],
+      "errors": [
+        "https://www.rra.gov.rw/: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+      ],
       "fetched": 1,
       "records": 1,
       "source_id": "RRA",
@@ -110,8 +110,10 @@
     },
     {
       "errors": [
-        "https://data.worldbank.org/indicator/SP.POP.GROW?locations=RW: HTTP Error 500: Internal Server Error",
-        "https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS?locations=RW: HTTP Error 500: Internal Server Error"
+        "https://data.worldbank.org/indicator/SP.POP.GROW?locations=RW: The read operation timed out",
+        "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=RW: The read operation timed out",
+        "https://data.worldbank.org/indicator/ER.H2O.FWTL.ZS?locations=RW: The read operation timed out",
+        "https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS?locations=RW: The read operation timed out"
       ],
       "fetched": 12,
       "records": 12,
